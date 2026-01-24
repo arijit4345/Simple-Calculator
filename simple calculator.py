@@ -42,3 +42,7 @@ while True:
     except ZeroDivisionError:
         print("Can't divide by zero")
 
+    except Exception as e:
+        print(e)
+
+
